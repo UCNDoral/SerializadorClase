@@ -39,25 +39,26 @@ namespace SelrializadorEjemplo
 
             Persona julito = new Persona(1, "Julito", 12);
 
-            FileStream archivo = new FileStream("archivo.dat", FileMode.Create);
+
+            List<Persona> personas = new List<Persona> { 
+            
+                new Persona(2,"Carlos", 15),
+                new Persona(3,"Maria", 18)
+
+            };
+
+            FileStream archivo = new FileStream("lista.dat", FileMode.Create);
             
             BinaryFormatter formatter = new BinaryFormatter();
 
-            formatter.Serialize(archivo, julito);
+            formatter.Serialize(archivo, personas);
             archivo.Close();
 
-            Console.WriteLine("Objeto guardado correctamente!!");
+            Console.WriteLine("Lista de Objetos guardado correctamente!!");
 
-            FileStream archivoOpen = new FileStream("archivo.dat", FileMode.Open);
+            FileStream archivoOpen = new FileStream("lista.dat", FileMode.Open);
             BinaryFormatter formatterOpen = new BinaryFormatter();
 
-            Persona JuliroOpen = (Persona)formatter.Deserialize(archivoOpen);
-            archivoOpen.Close();
-
-
-            JuliroOpen.Mostrar();
-            
-            Console.WriteLine("Objeto Leido correctamente!!");
 
             Console.ReadLine();
 
