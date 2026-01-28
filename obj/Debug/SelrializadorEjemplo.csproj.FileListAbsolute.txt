@@ -1,0 +1,7 @@
+C:\Users\UCN\Desktop\ArquitecturaSW\SelrializadorEjemplo\bin\Debug\SelrializadorEjemplo.exe.config
+C:\Users\UCN\Desktop\ArquitecturaSW\SelrializadorEjemplo\bin\Debug\SelrializadorEjemplo.exe
+C:\Users\UCN\Desktop\ArquitecturaSW\SelrializadorEjemplo\bin\Debug\SelrializadorEjemplo.pdb
+C:\Users\UCN\Desktop\ArquitecturaSW\SelrializadorEjemplo\obj\Debug\SelrializadorEjemplo.csproj.AssemblyReference.cache
+C:\Users\UCN\Desktop\ArquitecturaSW\SelrializadorEjemplo\obj\Debug\SelrializadorEjemplo.csproj.CoreCompileInputs.cache
+C:\Users\UCN\Desktop\ArquitecturaSW\SelrializadorEjemplo\obj\Debug\SelrializadorEjemplo.exe
+C:\Users\UCN\Desktop\ArquitecturaSW\SelrializadorEjemplo\obj\Debug\SelrializadorEjemplo.pdb
